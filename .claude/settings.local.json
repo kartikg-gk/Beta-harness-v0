@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python demo/run_demo.py)",
+      "Bash(echo \"EXIT CODE: $?\")",
+      "Bash(python -m pytest tests/)",
+      "Bash(python -c \":*)",
+      "Bash(python -m pyright harness/)",
+      "Bash(pip install:*)",
+      "Bash(python -m pytest tests/test_harness.py -v)",
+      "Bash(pip show:*)",
+      "Bash(python demo/run_stress.py 1)",
+      "Bash(python demo/run_stress.py)",
+      "Bash(rm demo/run_stress.py demo/run_bare.py demo/broken.py demo/test_math.py demo/utils.py)",
+      "Bash(rm -rf demo/__pycache__)"
+    ]
+  }
+}
